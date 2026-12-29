@@ -1,0 +1,9 @@
+# Editor and operating system temporary files
+*.bak
+*.swp
+~$*
+Thumbs.db
+.DS_Store
+
+# Local scratch files
+/tmp/
